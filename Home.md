@@ -50,14 +50,18 @@ Advanced topics in Unity
 + Shaders and Image effects?
 + Navigation and Pathfinding?
 + [Interactive cloth](https://docs.unity3d.com/460/Documentation/Manual/class-InteractiveCloth.html): [tut1](https://www.polygon-treehouse.com/blog/2017/8/4/howtoponcho), [tut2](http://jeffhuigames.com/blog/2016/5/18/tutorial-simple-interactable-cloth-in-unity), [gpu cloth asset](https://assetstore.unity.com/packages/tools/physics/gpu-cloth-tool-79734)
++ Video player
++ Audio
 
 PC - Using unity to work with Arduino as input or output, not using embodied display HMD/HWD. [This example is not unity but good to get peoples ideas going](http://www.kentcaldwell.com/postdigitallands.html), more common examples would be [doing stuff with robots](https://www.youtube.com/channel/UC3KEoMzNz8eYnwBC34RaKCQ), [weird controller](http://aipanic.com/projects/wobbler), [NIME](https://www.youtube.com/watch?v=eTSNJPs8OH8) or [triggering events for audio, display, or projection](https://vimeo.com/170547196).
 
 AR - [vuforia smaples](https://developer.vuforia.com/downloads/samples). Stuff [putting dicks on sculptures ar](https://vimeo.com/170547196)
 
-AV - Using Arduino to do stuff in unity
+AV - Using Arduino to do physical stuff with VR, [real sound triggering in VR](https://vimeo.com/107016236)
 
-VR - tilt brush 2 unity workflow?
+VR - 
++ tilt brush 2 unity workflow?
++ [play 360 video](https://unity3d.com/solutions/360video)
 
 ## Resources
 [NYU Course on PC](https://itp.nyu.edu/physcomp/lessons/)
