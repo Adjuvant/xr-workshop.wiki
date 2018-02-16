@@ -3,8 +3,9 @@ Welcome to the xr-workshop wiki!
 # Format
 
 2 afternoon's (1400-1900)
-	+ Day 1: All unity, in G2 on individual machines
-	+ Day 2: Vive examples and AR stuff, mostly. 50% working in ar 50% working with vr, switch half way through. 
+
++ Day 1: All unity, in G2 on individual machines
++ Day 2: Vive examples and AR stuff, mostly. 50% working in ar 50% working with vr, switch half way through. 
 
 # Materials
 
