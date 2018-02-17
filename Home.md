@@ -64,6 +64,10 @@ VR -
 + [play 360 video](https://unity3d.com/solutions/360video)
 
 ## Resources
+[Notts Uni module on MR](http://www.cs.nott.ac.uk/~pszmw/G54MXR/)
+
+[Code group AR.js workshop](https://github.com/codekitchensd/2017-09-14-web-augmented-reality)
+
 [NYU Course on PC](https://itp.nyu.edu/physcomp/lessons/)
 
 Arduino w Unity stuff: [Open code and tutorial](https://www.alanzucconi.com/2015/10/07/how-to-integrate-arduino-with-unity/), [ArdUnity](https://assetstore.unity.com/packages/tools/input-management/ardunity-basic-60643), [Uniduino](https://assetstore.unity.com/packages/tools/input-management/uniduino-arduino-for-unity-6804),
